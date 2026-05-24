@@ -1,5 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import {requireNativeModule} from "expo";
 
 export default function App() {
   return (
@@ -9,6 +10,9 @@ export default function App() {
     </View>
   );
 }
+
+const AppUpdateModule = requireNativeModule('AppUpdateModule');
+console.log('HELLO', AppUpdateModule.Hello)
 
 const styles = StyleSheet.create({
   container: {
