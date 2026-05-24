@@ -17,6 +17,26 @@
         ]
       }
     },
+    "plugins": [
+      [
+        "expo-widgets",
+        {
+          "enablePushNotifications": true,
+          "widgets": [
+            {
+              "name": "AABuilds",
+              "displayName": "AA Build Orders",
+              "description": "AA Quick access to your favorite build order",
+              "contentMarginsDisabled": true,
+              "supportedFamilies": [
+                "systemMedium",
+                "systemLarge"
+              ]
+            }
+          ]
+        }
+      ]
+    ],
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
